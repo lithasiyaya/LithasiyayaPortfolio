@@ -1,0 +1,204 @@
+/*
+ * Globals
+ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*
+ * Base structure
+ */
+
+/*
+ * Header
+ */
+
+.banner-wrap {
+  /* feel free to use your own img  */
+  background-image: url(resources/Litha.jpeg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  z-index: 1;
+}
+.overlay {
+  z-index: -1;
+  height: 100%;
+  width: 100%;
+  background: black;
+  opacity: 50%;
+  position: absolute;
+  top: 0;
+}
+
+.nav-masthead .nav-link {
+  padding: 0.25rem 0;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.5);
+  background-color: transparent;
+  border-bottom: 0.25rem solid transparent;
+}
+
+.nav-masthead .nav-link:hover,
+.nav-masthead .nav-link:focus {
+  border-bottom-color: rgba(255, 255, 255, 0.25);
+}
+
+.nav-masthead .nav-link + .nav-link {
+  margin-left: 1rem;
+}
+
+.nav-masthead .active {
+  color: #fff;
+  border-bottom-color: #fff;
+}
+
+.scrolling {
+  background: black;
+  opacity: 80%;
+  transition: all 0.5s;
+}
+
+#about-us {
+  background-color: aqua;
+  color:#003366;
+}
+#projects {
+  background-color: aqua;
+  color:#003366;
+}
+#contact {
+  background-color: aqua;
+  color:#003366;
+}
+
+@media (prefers-color-scheme: dark) {
+  #about-us,
+  #projects,
+  #contact {
+    background-color: #0b1b2a;
+    color: #d7e7ff;
+  }
+
+  #about-us mark,
+  #projects mark,
+  #contact mark {
+    background-color: #0f2a44;
+    color: #d7e7ff;
+  }
+
+  .card {
+    background-color: #122235;
+    color: #d7e7ff;
+  }
+}
+
+.theme-toggle {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.project-card-img {
+  height: 190px;
+  object-fit: cover;
+}
+
+body.theme-dark #about-us,
+body.theme-dark #projects,
+body.theme-dark #contact {
+  background-color: #0b1b2a;
+  color: #d7e7ff;
+}
+
+body.theme-dark #about-us mark,
+body.theme-dark #projects mark,
+body.theme-dark #contact mark {
+  background-color: #0f2a44;
+  color: #d7e7ff;
+}
+
+body.theme-dark .card {
+  background-color: #122235;
+  color: #d7e7ff;
+}
+
+body.theme-light #about-us,
+body.theme-light #projects,
+body.theme-light #contact {
+  background-color: aqua;
+  color: #003366;
+}
+
+body.theme-light #about-us mark,
+body.theme-light #projects mark,
+body.theme-light #contact mark {
+  background-color: #fcf8e3;
+  color: #003366;
+}
+
+@media print {
+  * {
+    color: #000000 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  @page {
+    margin: 0.6in;
+  }
+
+  body {
+    font-size: 11pt;
+    line-height: 1.35;
+  }
+
+  header,
+  .banner-wrap,
+  .overlay,
+  footer,
+  nav,
+  button,
+  .theme-toggle {
+    display: none !important;
+  }
+
+  section {
+    padding: 0 !important;
+    margin: 0 0 16pt 0 !important;
+    page-break-inside: avoid;
+  }
+
+  .container,
+  .card,
+  .card-body {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .card {
+    border: 1px solid #000000 !important;
+    border-radius: 0 !important;
+  }
+
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+  a,
+  a:visited {
+    text-decoration: underline !important;
+  }
+}
+
